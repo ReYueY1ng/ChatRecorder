@@ -8,10 +8,7 @@ version = "1.1.0"
 description = "ChatRecorder — record Mini World chat to per-user SQLite databases"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-dependencies = [
-    "mwrc-console>=2.0",
-    "loguru",
-]
+dependencies = ["mwrc-console>=2.0", "loguru"]
 
 [project.optional-dependencies]
 gui = ["flet>=0.86"]
@@ -28,9 +25,7 @@ dev = ["pytest", "pytest-asyncio", "ruff", "mwrc-chatrecorder[gui,tui]"]
 packages = ["chatrecorder"]
 
 [tool.uv.sources]
-mwrc-console = { path = "../mwrc", editable = true }
-# CI / post-public alternative:
-# mwrc-console = { git = "https://github.com/ReYueY1ng/mwrc", rev = "<sha>" }
+mwrc-console = { git = "https://github.com/ReYueY1ng/mwrc", rev = "06fcf57a06b46b0d1696380d5cef6ae441baf223" }
 
 [tool.ruff]
 line-length = 100
